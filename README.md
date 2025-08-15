@@ -43,12 +43,7 @@ The creation of WebWizard adhered to a well-defined methodology, ensuring a syst
 •	**Validation:** Extensive testing was conducted to validate the application's performance, security, and usability. Rigorous testing helped identify and rectify any issues, ensuring that WebWizard operates reliably.
 
 This methodology ensured that every aspect of WebWizard's development was thoroughly planned and executed.
-## Project Members
 
-- Md Nayeem Ahmed\
-    -> ID : -24222---5341173
-- Md. Shakib Hossen\
-    -> ID : -24222---5341174
 
 ## Fact
 It is a Universty capstone project. Implemented features are at a basic level. There are lot's of more approach to check web vulnerability.\
